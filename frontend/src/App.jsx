@@ -1,12 +1,14 @@
 import React from 'react'
-import Navbar from './components/navbar'
-import Banner from './components/banner'
+import Navbar from './components/Navbar'
+import Banner from './components/Banner'
+import Footer from './components/Footer' // ✅ Added import
 
 function App() {
   return (
     <>
-    < Navbar /> 
-    <Banner />
+      <Navbar /> 
+      <Banner />
+      <Footer />
     </>
   )
 }
