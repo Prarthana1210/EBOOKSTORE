@@ -2,8 +2,12 @@ import React from "react";
 
 function Footer() {
   return (
-    <footer className="bg-gray-100 text-gray-700 py-8 mt-16 shadow-inner rounded-t-2xl">
+    <footer
+      id="contact-footer"
+      className="bg-gray-100 dark:bg-gray-900 text-gray-700 dark:text-gray-300 py-8 mt-16 shadow-inner rounded-t-2xl"
+    >
       <div className="max-w-screen-xl mx-auto px-6 text-center space-y-5">
+
         {/* Navigation Links */}
         <nav className="flex flex-wrap justify-center gap-8 text-sm font-medium">
           <a href="#" className="hover:text-blue-600 transition-colors">About us</a>
@@ -14,6 +18,7 @@ function Footer() {
 
         {/* Social Media Icons */}
         <div className="flex justify-center gap-8">
+
           {/* Twitter */}
           <a
             href="https://twitter.com"
@@ -70,7 +75,7 @@ function Footer() {
         <p className="text-sm text-gray-500 mt-4">
           © {new Date().getFullYear()} — All rights reserved by{" "}
           <span className="font-semibold text-gray-700">
-            ACME Industries Ltd
+            ReadHub Digital
           </span>
         </p>
       </div>

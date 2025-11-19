@@ -1,16 +1,19 @@
-import React from 'react'
-import Navbar from './components/Navbar'
-import Banner from './components/Banner'
-import Footer from './components/Footer' // ✅ Added import
+// App.jsx
+
+import React from "react";
+import Home from "./home/Home";
+import { Route, Routes } from "react-router-dom";
+import Course from "./components/Course";
 
 function App() {
   return (
     <>
-      <Navbar /> 
-      <Banner />
-      <Footer />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/course" element={<Course />} />
+      </Routes>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
